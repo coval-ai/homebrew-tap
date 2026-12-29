@@ -1,26 +1,26 @@
 class Coval < Formula
   desc "CLI for Coval AI agent evaluation platform"
   homepage "https://coval.dev"
-  version "0.11.4"
+  version "0.11.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/coval-ai/cli/releases/download/v0.11.4/coval-macos-arm64.tar.gz"
-      sha256 "da6fa57bf6868f95c7a0cbd3aca7a85d74c3414f3518aecd06e7db60b26b42d3"
+      url "https://github.com/coval-ai/cli/releases/download/v0.11.5/coval-macos-arm64.tar.gz"
+      sha256 "ddfe55a5da7da5608912a3b3c831b4c29a2b4e5a84aee82181d8a608c03be3c9"
     else
-      url "https://github.com/coval-ai/cli/releases/download/v0.11.4/coval-macos-x64.tar.gz"
-      sha256 "94b772c853806c1852e6d016d4c909f89bf979e0833b408ae8afbcb720b6fb01"
+      url "https://github.com/coval-ai/cli/releases/download/v0.11.5/coval-macos-x64.tar.gz"
+      sha256 "2e940274fcef171eb2bd43165f6d56a068a9af59d9b1cd281b9cd9709939ee93"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/coval-ai/cli/releases/download/v0.11.4/coval-linux-arm64.tar.gz"
-      sha256 "5541f6fac47521f99e0e9c6bb74c9befd780fcc23f8a94563205597ac67b3457"
+      url "https://github.com/coval-ai/cli/releases/download/v0.11.5/coval-linux-arm64.tar.gz"
+      sha256 "8cc85e37c64069b155ccd4e4f9f60200d848fe262ef130947f9d8e58cd99b113"
     else
-      url "https://github.com/coval-ai/cli/releases/download/v0.11.4/coval-linux-x64.tar.gz"
-      sha256 "cd431878b13a8ac75481ea99a8e8fd3cd989c77069ff592c1ec3d81d950a9cd7"
+      url "https://github.com/coval-ai/cli/releases/download/v0.11.5/coval-linux-x64.tar.gz"
+      sha256 "c0196fd50328104228db089394bca5fc5bbc509738f7dee5e414c1d5cdf8b44e"
     end
   end
 
